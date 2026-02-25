@@ -1,0 +1,63 @@
+.box {
+  width: 200px;
+  height: 200px;
+  background-color:lawngreen ;
+  border: 5px solid gold;
+  margin: 10px;
+  font-size: 50px;
+  text-align: center;
+  line-height: 200px;
+  font-size: bold;
+  transition: all 1s ease-in-out;
+}
+.box-1:hover {
+  background-color: black;
+  color: grey;
+  font-size: 30px;
+  transform: translate(200px);
+}
+.box-2:active {
+  background-color: darkslategray;
+  color: white;
+  transform: rotateX(180deg);
+}
+.box-3:hover {
+  background-color: wheat;
+  color: red;
+  transform: rotateY(360deg);
+}
+.box-4:active {
+  background-color: rgb(20, 213, 213);
+  color: white;
+  transform: scale(1.5);
+}
+.box-5:hover {
+  background-color: wheat;
+  color: red;
+  transform: scaleX(2);  
+}
+.box-6:active {
+  background-color: darkslategray;
+  color: white;
+  transform: skew(-50deg);
+  }
+.box-7:hover {
+  background-color: rebeccapurple;
+  color: rosybrown;
+  transform: translate(100px);
+}
+.box-8:active {
+  background-color: magenta;
+  color: navy;
+  transform: scaleY(2);
+}
+.box-9:hover {
+  background-color: darkcyan;
+  color: greenyellow;
+  transform: skewX(55deg);
+}
+.box-10:active {
+  background-color: violet;
+  color: salmon;
+  transform: skewY(20deg);
+}
